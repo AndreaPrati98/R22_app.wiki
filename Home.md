@@ -1,5 +1,7 @@
 Welcome to the R22_app wiki!
 
+Here a useful [Flutter Course](https://fluttercrashcourse.com/), in case you need.
+
 # R22_app
 
 The idea behind this application is to make possible to record live the data recorded and streamed by the **WIO Terminal**. 
