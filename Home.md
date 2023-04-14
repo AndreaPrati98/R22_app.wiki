@@ -22,3 +22,18 @@ The first one is the older, it's using a bluetooth library that is not actually 
 About the libraries, here the explanation on the ones about bluetooth: \
 In order to enable the bluetooth on a real smartphone, firstly the [flutter_blue](https://pub.dev/packages/flutter_blue) and [flutter_blue_plus](https://pub.dev/packages/flutter_blue_plus) packages have been tried, but they seemed to not work. Then, [flutter_reactive_ble](https://pub.dev/packages/flutter_reactive_ble) package has been found, considerated that it's maintained by [Philips](https://pub.dev/publishers/meethue.com/packages) company it's been more logical to try to develop the application around this last package, since it's at the 5th version and it is, again, backed by Philips. 
 
+# Create the documentation
+
+For documentation [dartdoc](https://pub.dev/packages/dartdoc) has been used. \
+It's a super easy and super useful package that allow to create html pages automatically out of a flutter application (or dart code).
+
+In order to create the doc you have to write in the cmd from the root of the **Flutter** project: \
+```bash
+$ dart doc .
+```
+
+Then, you can type: \
+```bash
+$ dart pub global activate dhttpd
+$ dhttpd --path doc/api
+```
